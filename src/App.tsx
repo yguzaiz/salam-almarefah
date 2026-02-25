@@ -647,7 +647,7 @@ function QuestionModal({
   onAnswer: (correct: boolean) => void;
   muted: boolean;
 }) {
-  const [timeLeft, setTimeLeft] = useState(10);
+  const [timeLeft, setTimeLeft] = useState(20);
   const [selectedAnswer, setSelectedAnswer] = useState<number | null>(null);
   const [showResult, setShowResult] = useState<'correct' | 'wrong' | 'timeout' | null>(null);
 
